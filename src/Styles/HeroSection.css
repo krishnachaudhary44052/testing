@@ -1,0 +1,128 @@
+
+.hero-section-container {
+    position: relative;
+    height: 100vh; 
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: 0;
+}
+
+.hero-video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 10;
+}
+
+.hero-content-wrapper {
+    position: relative;
+    z-index: 20;
+    text-align: center;
+    color: white;
+    padding: 1rem;
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 3rem; 
+    font-weight: 700;
+    transition: opacity 1s ease-in;
+    opacity: 0;
+}
+
+.hero-subtitle {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #99f6e4; 
+    transition: opacity 1s ease-in;
+    opacity: 0;
+}
+
+.hero-description {
+    margin-top: 2rem;
+    max-width: 48rem;
+    font-size: 1.125rem; 
+    line-height: 1.6;
+    transition: opacity 1s ease-in;
+    opacity: 0;
+}
+
+.hero-cta-button {
+    margin-top: 3rem;
+    padding: 0.75rem 2rem;
+    background-color: #047857;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, opacity 1s ease-in;
+    opacity: 0;
+}
+
+.hero-cta-button:hover {
+    background-color: #059669; 
+}
+
+.is-visible {
+    opacity: 1;
+}
+
+.hero-sidebar-cta {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: bottom left;
+    z-index: 30;
+   
+    margin-right: -20px; 
+}
+
+.sidebar-cta-button {
+    background-color: #047857;
+    color: white;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+}
+
+.sidebar-cta-button:hover {
+    background-color: #059669;
+}
+
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 4.5rem; 
+    }
+
+    .hero-subtitle {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 1.25rem;
+    }
+}
